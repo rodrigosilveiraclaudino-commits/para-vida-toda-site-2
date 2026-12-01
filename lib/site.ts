@@ -5,7 +5,7 @@ export const site = {
   phoneHref: "tel:+5548992196268",
   whatsappNumber: "5548992196268",
   email: "rodrigosilveiraclaudino@gmail.com",
-  address: "Atendimento em Santa Catarina, Paraná e Rio Grande do Sul",
+  address: "Atendimento em todo o Brasil — presencial conforme região e escopo do serviço, com consultoria e suporte técnico nacional.",
 }
 
 export function whatsappLink(message?: string) {

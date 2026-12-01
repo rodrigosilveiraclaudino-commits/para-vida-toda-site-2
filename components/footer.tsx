@@ -17,7 +17,7 @@ export function Footer() {
               </span>
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-primary-foreground/75">
-              Responsabilidade Técnica, projetos, instalação, manutenção e consultoria em tratamento de água.
+              Responsabilidade Técnica, projetos, instalação e manutenção em todo o Brasil. Atendimento presencial conforme região e escopo do serviço, com consultoria e suporte técnico nacional.
             </p>
             <div className="mt-6 flex gap-3">
               {[

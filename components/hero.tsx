@@ -30,7 +30,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Responsabilidade Técnica, projetos personalizados, instalação e manutenção de sistemas de tratamento de água, com atendimento especializado em Santa Catarina, Paraná e Rio Grande do Sul.
+            Responsabilidade Técnica, projetos personalizados, instalação e manutenção de sistemas de tratamento de água em todo o Brasil. Atendimento presencial conforme a região e o escopo do serviço, com consultoria e suporte técnico nacional.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
