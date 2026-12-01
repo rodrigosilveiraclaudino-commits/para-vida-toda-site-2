@@ -53,11 +53,11 @@ export function About() {
             </p>
             <p>
               <strong className="font-semibold text-foreground">
-                A PARA VIDA TODA atende empresas e indústrias em todo o território
-                nacional
+                Localizada na região Sul do Brasil, a PARA VIDA TODA atende empresas e
+                indústrias em todo o território nacional
               </strong>
-              , com atendimento presencial conforme a região e o escopo do serviço,
-              além de consultoria e suporte técnico em todo o Brasil.
+              , com atendimento presencial conforme a região e o serviço contratado,
+              além de consultoria e suporte técnico.
             </p>
           </div>
 

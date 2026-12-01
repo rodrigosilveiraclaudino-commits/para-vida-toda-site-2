@@ -5,7 +5,7 @@ import { Plus, Minus } from "lucide-react"
 import { SectionHeading } from "@/components/section-heading"
 
 const faqs = [
-  { q: "Vocês atendem minha cidade?", a: "Atendemos todo o Brasil. O atendimento presencial é realizado conforme a região e o escopo do serviço; também oferecemos consultoria e suporte técnico em todo o território nacional. Entre em contato para avaliarmos sua necessidade." },
+  { q: "Vocês atendem minha cidade?", a: "O atendimento contempla Santa Catarina, Paraná e Rio Grande do Sul. Entre em contato informando sua localização e necessidade para verificarmos o atendimento." },
   { q: "Como solicitar orçamento?", a: "Entre em contato pelo WhatsApp para apresentar sua necessidade e avaliar a melhor solução técnica e o orçamento." },
   { q: "Vocês fazem manutenção?", a: "Sim. Atuo com manutenção preventiva e corretiva em sistemas de tratamento de água." },
   { q: "Prestam Responsabilidade Técnica?", a: "Sim. Ofereço serviços de Responsabilidade Técnica conforme a atividade, as exigências aplicáveis e o escopo contratado." },

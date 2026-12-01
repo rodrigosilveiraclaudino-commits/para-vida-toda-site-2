@@ -16,9 +16,9 @@ export function Cta() {
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-primary-foreground/85">
             Fale com nossa equipe técnica e receba um diagnóstico e orçamento
-            personalizado para o seu sistema. Atendemos todo o Brasil, com atendimento
-            presencial conforme a região e o escopo do serviço, além de consultoria e
-            suporte técnico nacional.
+            personalizado para o seu sistema. O atendimento presencial ocorre conforme
+            a região e o escopo do serviço, com consultoria e suporte técnico para todo
+            o Brasil.
           </p>
 
           <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
