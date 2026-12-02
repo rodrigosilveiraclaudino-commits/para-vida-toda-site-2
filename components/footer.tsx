@@ -1,4 +1,5 @@
-import { Droplets, Phone, Mail, MapPin, MessageCircle, Globe, Share2, Link as LinkIcon } from "lucide-react"
+import { Phone, Mail, MapPin, MessageCircle, Globe, Share2, Link as LinkIcon } from "lucide-react"
+import { BrandLogo } from "@/components/brand-logo"
 import { site, navLinks, whatsappLink } from "@/lib/site"
 
 export function Footer() {
@@ -7,14 +8,8 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-16 md:px-6">
         <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr_1.2fr]">
           <div>
-            <div className="flex items-center gap-2.5">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent text-accent-foreground">
-                <Droplets className="h-5 w-5" aria-hidden="true" />
-              </span>
-              <span className="flex flex-col leading-none">
-                <span className="font-heading text-sm font-bold tracking-tight">PARA VIDA TODA</span>
-                <span className="text-[11px] text-primary-foreground/70">Tratamento de Água</span>
-              </span>
+            <div className="inline-flex rounded-xl bg-background p-3">
+              <BrandLogo className="h-14 w-auto" />
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-primary-foreground/75">
               Responsabilidade Técnica, projetos, instalação, manutenção e consultoria em tratamento de água.

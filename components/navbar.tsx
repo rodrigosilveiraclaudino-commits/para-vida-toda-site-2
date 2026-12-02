@@ -1,7 +1,8 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { Droplets, Menu, X, MessageCircle } from "lucide-react"
+import { Menu, X, MessageCircle } from "lucide-react"
+import { BrandLogo } from "@/components/brand-logo"
 import { navLinks, whatsappLink } from "@/lib/site"
 
 export function Navbar() {
@@ -24,18 +25,8 @@ export function Navbar() {
       }`}
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-6 lg:h-20">
-        <a href="#inicio" className="flex items-center gap-2.5" aria-label="PARA VIDA TODA - Início">
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-            <Droplets className="h-5 w-5" aria-hidden="true" />
-          </span>
-          <span className="flex flex-col leading-none">
-            <span className="font-heading text-sm font-bold tracking-tight text-brand-dark">
-              PARA VIDA TODA
-            </span>
-            <span className="text-[11px] font-medium text-muted-foreground">
-              Tratamento de Água
-            </span>
-          </span>
+        <a href="#inicio" className="flex shrink-0 items-center" aria-label="PARA VIDA TODA - Início">
+          <BrandLogo priority className="h-11 w-auto md:h-14" />
         </a>
 
         <ul className="hidden items-center gap-8 lg:flex">
