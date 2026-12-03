@@ -1,12 +1,12 @@
 import Image from "next/image"
-import { ArrowRight, MessageCircle, ShieldCheck, PencilRuler, Wrench, CalendarCheck } from "lucide-react"
+import { ArrowRight, MessageCircle, ShieldCheck, PencilRuler, HeartPulse, CalendarCheck } from "lucide-react"
 import { whatsappLink } from "@/lib/site"
 
 const badges = [
   { icon: ShieldCheck, label: "Responsabilidade Técnica" },
-  { icon: PencilRuler, label: "Projetos Personalizados" },
-  { icon: Wrench, label: "Instalação Especializada" },
+  { icon: PencilRuler, label: "Projetos e Dimensionamento" },
   { icon: CalendarCheck, label: "Manutenção Preventiva" },
+  { icon: HeartPulse, label: "Acompanhamento Técnico" },
 ]
 
 export function Hero() {
@@ -26,11 +26,14 @@ export function Hero() {
           </span>
 
           <h1 className="mt-6 font-heading text-4xl font-bold leading-[1.1] tracking-tight text-balance text-brand-dark md:text-5xl lg:text-6xl">
-            Soluções inteligentes em tratamento de água para sua empresa.
+            Tratamento de água exige cuidado contínuo. Sua empresa precisa de um parceiro técnico.
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Localizada na região Sul do Brasil, a PARA VIDA TODA oferece soluções em tratamento de água para empresas e indústrias em todo o território nacional. Atendimento presencial conforme a região e o escopo do serviço, além de consultoria e suporte técnico para todo o Brasil.
+            Projetos, dimensionamento, manutenção e acompanhamento técnico de sistemas de tratamento de água.
+          </p>
+          <p className="mt-4 max-w-xl text-base font-semibold leading-relaxed text-primary md:text-lg">
+            Soluções técnicas para sua empresa, com acompanhamento e compromisso de longo prazo.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -38,7 +41,7 @@ export function Hero() {
               href={whatsappLink("Olá! Gostaria de solicitar um orçamento para tratamento de água.")} target="_blank" rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-md shadow-primary/20 transition-transform hover:scale-[1.03]"
             >
-              Solicitar Orçamento
+              Solicite uma avaliação técnica
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
@@ -51,6 +54,10 @@ export function Hero() {
               Falar pelo WhatsApp
             </a>
           </div>
+
+          <p className="mt-4 text-sm text-muted-foreground">
+            Atendimento em todo o território nacional, presencial conforme a região e o escopo do serviço, com consultoria e suporte técnico nacional.
+          </p>
 
           <ul className="mt-10 grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
             {badges.map(({ icon: Icon, label }) => (

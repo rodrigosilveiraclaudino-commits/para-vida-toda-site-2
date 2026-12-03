@@ -1,36 +1,42 @@
-import { ClipboardCheck, DraftingCompass, HardHat, Wrench, Lightbulb, Gauge } from "lucide-react"
+import { ClipboardCheck, DraftingCompass, HardHat, Wrench, HeartPulse, Gauge } from "lucide-react"
 import { SectionHeading } from "@/components/section-heading"
 
 const services = [
   {
-    icon: ClipboardCheck,
-    title: "Responsabilidade Técnica",
-    desc: "Suporte técnico e responsabilidade profissional conforme a atividade, as exigências aplicáveis e o escopo contratado.",
+    icon: Wrench,
+    title: "Manutenção Preventiva",
+    desc: "Manutenção preventiva e corretiva de sistemas de tratamento de água, com planejamento para manter o sistema em operação.",
+    featured: true,
+  },
+  {
+    icon: HeartPulse,
+    title: "Acompanhamento Técnico",
+    desc: "Acompanhamento técnico contínuo e orientação especializada para o seu sistema, conforme o escopo contratado.",
+    featured: true,
   },
   {
     icon: DraftingCompass,
     title: "Projetos",
     desc: "Desenvolvimento de projetos personalizados conforme a necessidade da sua empresa.",
-  },
-  {
-    icon: HardHat,
-    title: "Instalação",
-    desc: "Instalação especializada de equipamentos e sistemas de tratamento de água.",
-  },
-  {
-    icon: Wrench,
-    title: "Manutenção",
-    desc: "Manutenção preventiva e corretiva de sistemas de tratamento de água.",
-  },
-  {
-    icon: Lightbulb,
-    title: "Consultoria",
-    desc: "Avaliação técnica e orientação especializada para as necessidades do seu sistema.",
+    featured: true,
   },
   {
     icon: Gauge,
     title: "Dimensionamento de Sistemas",
     desc: "Dimensionamento de sistemas conforme as necessidades e condições da operação.",
+    featured: true,
+  },
+  {
+    icon: ClipboardCheck,
+    title: "Responsabilidade Técnica",
+    desc: "Suporte técnico e responsabilidade profissional conforme a atividade, as exigências aplicáveis e o escopo contratado.",
+    featured: true,
+  },
+  {
+    icon: HardHat,
+    title: "Instalação",
+    desc: "Instalação especializada de equipamentos e sistemas de tratamento de água.",
+    featured: false,
   },
 ]
 
@@ -41,14 +47,14 @@ export function Services() {
         <SectionHeading
           eyebrow="Nossos serviços"
           title="Como Podemos Ajudar"
-          description="Do projeto à manutenção, cobrimos todo o ciclo de vida do seu sistema de tratamento de água."
+          description="Da avaliação à manutenção contínua, cobrimos todo o ciclo de vida do seu sistema de tratamento de água."
         />
 
         <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map(({ icon: Icon, title, desc }) => (
+          {services.map(({ icon: Icon, title, desc, featured }) => (
             <div
               key={title}
-              className="group relative overflow-hidden rounded-2xl border border-border bg-card p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/5"
+              className={`group relative overflow-hidden rounded-2xl border bg-card p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/5 ${featured ? "border-accent/40 ring-1 ring-accent/20" : "border-border"}`}
             >
               <span className="absolute right-0 top-0 h-24 w-24 -translate-y-8 translate-x-8 rounded-full bg-accent/5 transition-transform duration-300 group-hover:scale-150" />
               <span className="relative flex h-12 w-12 items-center justify-center rounded-xl bg-accent/10 text-accent">

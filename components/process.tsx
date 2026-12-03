@@ -3,10 +3,10 @@ import { SectionHeading } from "@/components/section-heading"
 
 const steps = [
   { icon: Phone, title: "Contato", desc: "Você entra em contato e conta sua necessidade." },
-  { icon: Search, title: "Diagnóstico", desc: "Analisamos seu sistema e identificamos as soluções." },
-  { icon: FileText, title: "Proposta", desc: "Elaboramos uma proposta técnica personalizada." },
+  { icon: Search, title: "Avaliação do sistema", desc: "Analisamos seu sistema e identificamos as necessidades técnicas." },
+  { icon: FileText, title: "Plano técnico", desc: "Elaboramos uma proposta personalizada: projeto, manutenção ou acompanhamento." },
   { icon: Cog, title: "Execução", desc: "Realizamos o projeto, instalação ou manutenção." },
-  { icon: LineChart, title: "Acompanhamento", desc: "Suporte e acompanhamento conforme o serviço contratado." },
+  { icon: LineChart, title: "Acompanhamento contínuo", desc: "Evoluímos para manutenção preventiva e acompanhamento técnico de longo prazo." },
 ]
 
 export function Process() {
@@ -16,7 +16,7 @@ export function Process() {
         <SectionHeading
           eyebrow="Como trabalhamos"
           title="Nosso Processo"
-          description="Um fluxo claro e organizado, do primeiro contato ao acompanhamento dos resultados."
+          description="Um fluxo claro: a avaliação do sistema pode evoluir para um plano de manutenção e acompanhamento contínuo."
         />
 
         <div className="mt-16">
