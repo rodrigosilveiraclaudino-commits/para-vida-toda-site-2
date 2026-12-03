@@ -10,8 +10,8 @@ const highlights = [
 export function About() {
   return (
     <section id="sobre" className="scroll-mt-24 py-20 lg:py-28">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-16">
-        <div className="relative order-2 lg:order-1">
+      <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 md:px-6 lg:grid-cols-[2fr_3fr] lg:gap-16">
+        <div className="relative order-2 mx-auto w-full max-w-xs sm:max-w-sm lg:order-1 lg:max-w-none">
           <div className="overflow-hidden rounded-3xl border border-border shadow-xl">
             <Image
               src="/images/Retrato Profissional em Estação de Tratamento de Água.png"
