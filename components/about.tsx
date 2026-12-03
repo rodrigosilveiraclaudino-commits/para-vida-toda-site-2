@@ -14,11 +14,11 @@ export function About() {
         <div className="relative order-2 lg:order-1">
           <div className="overflow-hidden rounded-3xl border border-border shadow-xl">
             <Image
-              src="/images/technical-lead.png"
-              alt="Responsável técnico da PARA VIDA TODA"
-              width={560}
-              height={640}
-              className="h-full w-full object-cover"
+              src="/images/Retrato Profissional em Estação de Tratamento de Água.png"
+              alt="Responsável técnico da PARA VIDA TODA com prancheta em estação de tratamento de água"
+              width={1199}
+              height={1312}
+              className="h-auto w-full"
             />
           </div>
           <div className="absolute -right-4 bottom-8 hidden rounded-2xl border border-border bg-background px-5 py-4 shadow-xl sm:block">
