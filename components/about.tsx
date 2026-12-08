@@ -14,10 +14,10 @@ export function About() {
         <div className="relative order-2 mx-auto w-full max-w-xs sm:max-w-sm lg:order-1 lg:max-w-none">
           <div className="overflow-hidden rounded-3xl border border-border shadow-xl">
             <Image
-              src="/images/Retrato Profissional em Estação de Tratamento de Água.png"
+              src="/images/Retrato Corporativo em Estação de Tratamento de Água.png"
               alt="Responsável técnico da PARA VIDA TODA com prancheta em estação de tratamento de água"
-              width={1199}
-              height={1312}
+              width={1312}
+              height={1199}
               className="h-auto w-full"
             />
           </div>
