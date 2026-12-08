@@ -26,14 +26,14 @@ export function Hero() {
           </span>
 
           <h1 className="mt-6 font-heading text-4xl font-bold leading-[1.1] tracking-tight text-balance text-brand-dark md:text-5xl lg:text-6xl">
-            Tratamento de água exige cuidado contínuo. Sua empresa precisa de um parceiro técnico.
+            Soluções inteligentes em tratamento de água para sua empresa.
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Projetos, dimensionamento, manutenção e acompanhamento técnico de sistemas de tratamento de água.
+            Sua empresa precisa de um parceiro técnico para cuidar continuamente do tratamento de água.
           </p>
           <p className="mt-4 max-w-xl text-base font-semibold leading-relaxed text-primary md:text-lg">
-            Soluções técnicas para sua empresa, com acompanhamento e compromisso de longo prazo.
+            Projetos, dimensionamento, manutenção e acompanhamento técnico.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
