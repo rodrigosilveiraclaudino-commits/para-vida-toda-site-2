@@ -36,10 +36,14 @@ export function About() {
           </h2>
           <div className="mt-6 space-y-4 text-base leading-relaxed text-muted-foreground">
             <p>
-              Sou químico e possuo experiência prática na área de tratamento de água,
-              atuando em diferentes setores, incluindo as indústrias farmacêutica e
-              alimentícia. Ao longo de 15 anos, trabalhei com sistemas de osmose
-              reversa, envolvendo operação, manutenção, projetos e dimensionamento.
+              Sou formado em Química Industrial e Eletricista Industrial, com 15 anos de
+              experiência em sistemas de tratamento de água. Minha atuação reúne
+              conhecimentos químicos, operacionais e elétricos, com experiência em osmose
+              reversa, filtros, abrandadores, projetos, dimensionamento e manutenção.
+            </p>
+            <p>
+              Atuo em diferentes setores, incluindo as indústrias farmacêutica e
+              alimentícia.
             </p>
             <p>
               Também possuo experiência no desenvolvimento, dimensionamento, montagem
