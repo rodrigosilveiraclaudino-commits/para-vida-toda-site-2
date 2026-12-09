@@ -40,6 +40,9 @@ export function About() {
               experiência em sistemas de tratamento de água. Minha atuação reúne
               conhecimentos químicos, operacionais e elétricos, com experiência em osmose
               reversa, filtros, abrandadores, projetos, dimensionamento e manutenção.
+              Possuo registro profissional ativo no Conselho Regional de Química de Santa
+              Catarina (CRQ-SC), estando habilitado para atuar dentro das atribuições
+              profissionais aplicáveis.
             </p>
             <p>
               Atuo em diferentes setores, incluindo as indústrias farmacêutica e
